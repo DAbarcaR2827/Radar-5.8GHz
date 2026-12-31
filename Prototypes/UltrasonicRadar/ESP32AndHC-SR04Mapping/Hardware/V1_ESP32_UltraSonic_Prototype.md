@@ -1,4 +1,4 @@
-# Ultrasonic Mapping ESP32 Dual-Sensor Hardware Prototype specifications.
+# Ultrasonic ESP32 Dual-Sensor Hardware Prototype specifications.
 
 ## Hardware Setup
 
@@ -18,7 +18,7 @@ This fragile setup had to improve:
 - The measurements, the final design must have the precise measurements, especially for the Servo holder. So the piece has been redesigned.
 - The final design must be rigid, centered, and easily adjustable. Therefore, I designed new pieces and implemented the use of screws.
 
-## CAD Files & Prototype Photos
+## Prototype Photos and CAD files
 Prototype Photo:![Image](V1_ESP32_UltraSonic_Prototype.jpg)
 
 3D Models Download:
