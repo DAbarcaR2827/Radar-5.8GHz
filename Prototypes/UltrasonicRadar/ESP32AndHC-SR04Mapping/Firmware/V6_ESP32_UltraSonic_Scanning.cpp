@@ -2,11 +2,7 @@
   #include <NewPing.h>
   #include <ESP32Servo.h>
 
-  // Ctrl + Alt + B = Compile 
-  // Ctrl + Alt + U = Upload
-  // Ctrl + Shift + M = Serial Monitor
-
-  // put function declarations here:
+// In this verzion it rotates faster and gives more time for the ultrasound to bounce and be captured.
 
   NewPing sonar(26, 27, 200);
   NewPing sonar2(32, 33, 200);
