@@ -3,7 +3,7 @@ import serial
 import matplotlib.pyplot as plt
 import numpy as np
 import time
-
+ #### Optimized and less delay between the sensing and drawing
 Data = False
 
 ser = serial.Serial('COM4', 9600, timeout=1)
